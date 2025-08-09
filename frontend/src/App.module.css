@@ -1,0 +1,15 @@
+.app {
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f6f9ff 0%, #fffaf6 100%);
+  color: #1f2937;
+}
+
+.container {
+  max-width: 900px;
+  margin: 32px auto;
+  padding: 24px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.75));
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(22, 28, 37, 0.08);
+}

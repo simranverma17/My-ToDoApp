@@ -1,0 +1,56 @@
+.item {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:12px 14px;
+  border-radius:12px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.85), rgba(255,255,255,0.75));
+  box-shadow: 0 6px 18px rgba(15,23,42,0.04);
+  border: 1px solid rgba(15,23,42,0.03);
+}
+
+.left {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  cursor:pointer;
+}
+
+.check {
+  width:18px;
+  height:18px;
+  border-radius:6px;
+  border:2px solid rgba(99,102,241,0.5);
+}
+
+.checkActive {
+  width:18px;
+  height:18px;
+  border-radius:6px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background: linear-gradient(90deg,#6366f1,#8b5cf6);
+  color:white;
+}
+
+.text {
+  font-size:16px;
+  color:#111827;
+}
+
+.textDone {
+  font-size:16px;
+  color:#6b7280;
+  text-decoration: line-through;
+  opacity: 0.8;
+}
+
+.right .delete {
+  background:none;
+  border: none;
+  color:#ef4444;
+  cursor:pointer;
+  padding:6px 10px;
+  border-radius:8px;
+}
